@@ -113,3 +113,15 @@ This is a local/student project starter, not production-hardened. Before deploym
 - Visual Studio Code
 - Git
 - Modern Web Browser
+
+## Installation Requirements
+- Python 3.10 or above
+- Flask framework
+- SQLite database
+- Web browser
+
+## Setup Instructions
+1. Install Python.
+2. Install project dependencies using pip.
+3. Run the Flask application.
+4. Open the application in your browser.
