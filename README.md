@@ -126,6 +126,7 @@ This is a local/student project starter, not production-hardened. Before deploym
 7. Open the application in a web browser.
 
 
+
 - Passwords are stored securely using password hashing.
 - User sessions are managed through authentication.
 - Admin and User access are separated.
@@ -145,4 +146,20 @@ This is a local/student project starter, not production-hardened. Before deploym
 3. Run the Flask application.
 4. Open the application in your browser.
 
+
+
+
+## Browser Access
+- Open a modern web browser.
+- Enter http://127.0.0.1:5000 in the address bar.
+- Register a new user account to access home services.
+- Use the admin login to manage bookings.
+- Make sure the Flask server is running.
+ main
+
+## Support
+- For booking issues, contact the administrator.
+- Users should provide valid contact details.
+- Check booking status in the My Bookings dashboard.
+- Contact the admin for technician assignment queries.
 
