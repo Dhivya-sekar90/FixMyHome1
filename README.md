@@ -1,1 +1,45 @@
+<<<<<<< HEAD
+# FixMyHome — Full Flask Project
+
+## Features
+- Two login types: User and Admin (role is checked on the server).
+- Customer registration creates User accounts only.
+- User can browse services, submit bookings and track approval/status.
+- Admin can view every booking, approve pending requests, add technicians, assign a technician, and update progress.
+- Assigned technician name and phone appear in the customer's booking dashboard.
+- SQLite database is created automatically.
+
+## Run on Windows
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+py -m pip install -r requirements.txt
+py app.py
+```
+Open http://127.0.0.1:5000
+
+## Initial Admin Login
+- Login type: Admin
+- Email: dhivya7383@gmail.com
+- Initial password: Dhivya@7383
+
+The password is hashed before being stored in SQLite. This initial credential is included because the project owner requested it. Change it after first login before using the application beyond local testing. Do not publish this ZIP/repository with a real password. For a different initial admin credential, set `ADMIN_EMAIL` and `ADMIN_PASSWORD` environment variables before the first run.
+
+## Booking workflow
+1. Register a normal User account and log in using User Login.
+2. Select AC Service (or another service) and submit the booking.
+3. Log out, then use the Admin Login option with the initial admin credentials.
+4. In Admin Dashboard, click Approve on the Pending booking.
+5. Add a technician under Team Management (name, phone, specialty).
+6. Select that technician in the booking row and click Assign. The booking becomes Assigned.
+7. Use the status selector to change it to In Progress or Completed.
+8. User can see status and assigned technician contact details in My Bookings.
+
+## Database
+`fixmyhome.db` is created beside `app.py`. Back it up before deleting or replacing it. If the app already had an older database schema, back up and remove the old local `fixmyhome.db` once before first running this version so the new schema is created cleanly.
+
+## Security notes
+This is a local/student project starter, not production-hardened. Before deployment: set a strong random `SECRET_KEY`, replace the initial admin password, add CSRF protection, configure HTTPS, validate booking dates and phone numbers server-side, and use a production WSGI server with debug disabled. Do not commit `.env` or database files.
+=======
 # FixMyHome1
+>>>>>>> origin/Dhivya
