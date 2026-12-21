@@ -124,3 +124,11 @@ FixMyHome provides the following home services:
 5. Install the required dependencies.
 6. Start the Flask application.
 7. Open the application in a web browser.
+
+## Security Features
+
+- Passwords are stored securely using password hashing.
+- User sessions are managed through authentication.
+- Admin and User access are separated.
+- Protected pages require authentication.
+- User inputs are validated before processing.
