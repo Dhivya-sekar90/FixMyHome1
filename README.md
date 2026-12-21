@@ -125,6 +125,15 @@ This is a local/student project starter, not production-hardened. Before deploym
 6. Start the Flask application.
 7. Open the application in a web browser.
 
+
+
+- Passwords are stored securely using password hashing.
+- User sessions are managed through authentication.
+- Admin and User access are separated.
+- Protected pages require authentication.
+- User inputs are validated before processing.
+
+
 ## Installation Requirements
 - Python 3.10 or above
 - Flask framework
@@ -137,7 +146,9 @@ This is a local/student project starter, not production-hardened. Before deploym
 3. Run the Flask application.
 4. Open the application in your browser.
 
-Ashwini-PR4
+
+
+
 ## Browser Access
 - Open a modern web browser.
 - Enter http://127.0.0.1:5000 in the address bar.
@@ -151,3 +162,4 @@ Ashwini-PR4
 - Users should provide valid contact details.
 - Check booking status in the My Bookings dashboard.
 - Contact the admin for technician assignment queries.
+
