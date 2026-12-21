@@ -179,3 +179,11 @@ Ashwini-PR6
 3. Install the required packages using requirements.txt.
 4. Configure the database.
 5. Run the Flask application using python app.py.
+
+## Technology Stack
+- Python: Backend programming language.
+- Flask: Web application framework.
+- HTML: Page structure.
+- CSS: Page styling.
+- JavaScript: Client-side interactions.
+- SQLite: Database management.
