@@ -163,3 +163,12 @@ This is a local/student project starter, not production-hardened. Before deploym
 - Check booking status in the My Bookings dashboard.
 - Contact the admin for technician assignment queries.
 
+Ashwini-PR6
+## Project Structure
+- app.py: Main Flask application.
+- templates/: HTML pages.
+- static/css/: Stylesheets.
+- static/js/: JavaScript files.
+- requirements.txt: Python dependencies.
+- fixmyhome.db: SQLite database.
+- main
