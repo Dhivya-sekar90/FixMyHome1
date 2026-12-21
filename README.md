@@ -58,3 +58,12 @@ This is a local/student project starter, not production-hardened. Before deploym
 - Admin can add and manage technicians.
 - Admin can assign technicians to bookings.
 - Admin can update booking status.
+
+## User Workflow
+
+- Users can register and log in.
+- Users can browse available home services.
+- Users can submit service booking requests.
+- Users can view their booking history.
+- Users can track booking status.
+- Users can view assigned technician details.
