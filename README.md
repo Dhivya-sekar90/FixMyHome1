@@ -58,3 +58,10 @@ This is a local/student project starter, not production-hardened. Before deploym
 - Admin can add and manage technicians.
 - Admin can assign technicians to bookings.
 - Admin can update booking status.
+## Project Features
+- User Registration and Login
+- Service Booking
+- Admin Dashboard
+- Service Management
+- User-Friendly Interface
+- Error Handling with 404 Page
