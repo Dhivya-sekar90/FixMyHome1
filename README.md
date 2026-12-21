@@ -78,3 +78,12 @@ FixMyHome provides the following home services:
 - AC Repair and Service
 - Painting Services
 - Carpentry Services
+
+## Booking Status Details
+
+- Pending: Booking request is waiting for admin approval.
+- Approved: Admin has approved the booking.
+- Assigned: A technician has been assigned.
+- In Progress: Service work has started.
+- Completed: Service has been completed.
+- Cancelled: Booking has been cancelled.
