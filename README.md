@@ -87,3 +87,10 @@ FixMyHome provides the following home services:
 - In Progress: Service work has started.
 - Completed: Service has been completed.
 - Cancelled: Booking has been cancelled.
+
+## Technology Stack
+
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python Flask
+- Database: SQLite
+- Version Control: Git and GitHub
