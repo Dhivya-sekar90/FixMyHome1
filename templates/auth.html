@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}{{ 'Login' if mode=='login' else 'Create account' }} | FixMyHome{% endblock %}{% block content %}
+<div class="auth"><div class="authintro"><p class="eyebrow">WELCOME TO FIXMYHOME</p><h1>{{ 'Good to have you back.' if mode=='login' else 'A better way to care for home.' }}</h1><p>Book a service, follow its progress and know who is coming to help.</p></div><form class="panel" method="post">
+<h2>{{ 'Sign in' if mode=='login' else 'Create your account' }}</h2>
+{% if mode=='login' %}<p class="muted">Choose how you want to sign in.</p><div class="rolechoice"><label><input type="radio" name="login_role" value="user" checked> <span>♙ User Login</span></label><label><input type="radio" name="login_role" value="admin"> <span>▣ Admin Login</span></label></div>
+{% else %}<label>Full name<input name="name" required placeholder="Your name"></label>{% endif %}
+<label>Email address<input type="email" name="email" required placeholder="you@example.com"></label><label>Password<input type="password" name="password" required minlength="8" placeholder="At least 8 characters"></label>
+<button class="btn full" type="submit">{{ 'Login' if mode=='login' else 'Create account' }}</button>
+{% if mode=='login' %}<p class="muted center">New to FixMyHome? <a href="{{ url_for('register') }}">Create an account</a></p>{% else %}<p class="muted center">Already registered? <a href="{{ url_for('login') }}">Login</a></p><p class="tiny">Customer registration creates User accounts only. Admin access is restricted to the initial administrator.</p>{% endif %}
+</form></div>{% endblock %}

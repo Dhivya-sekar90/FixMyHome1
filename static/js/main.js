@@ -1,0 +1,1 @@
+document.querySelectorAll('input[type="date"]').forEach(input=>{const today=new Date().toISOString().slice(0,10);input.min=today;});
