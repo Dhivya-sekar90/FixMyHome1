@@ -114,3 +114,13 @@ FixMyHome provides the following home services:
 - Visual Studio Code
 - Git
 - Modern Web Browser
+
+## Installation and Setup
+
+1. Clone the FixMyHome repository.
+2. Navigate to the project directory.
+3. Create a Python virtual environment.
+4. Activate the virtual environment.
+5. Install the required dependencies.
+6. Start the Flask application.
+7. Open the application in a web browser.
