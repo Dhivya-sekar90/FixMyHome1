@@ -151,3 +151,11 @@ Ashwini-PR4
 - Users should provide valid contact details.
 - Check booking status in the My Bookings dashboard.
 - Contact the admin for technician assignment queries.
+
+## Project Structure
+- app.py: Main Flask application.
+- templates/: HTML pages.
+- static/css/: Stylesheets.
+- static/js/: JavaScript files.
+- requirements.txt: Python dependencies.
+- fixmyhome.db: SQLite database.
