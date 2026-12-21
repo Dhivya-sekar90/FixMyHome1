@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FixMyHome — Full Flask Project
 
 ## Features
@@ -39,3 +40,6 @@ The password is hashed before being stored in SQLite. This initial credential is
 
 ## Security notes
 This is a local/student project starter, not production-hardened. Before deployment: set a strong random `SECRET_KEY`, replace the initial admin password, add CSRF protection, configure HTTPS, validate booking dates and phone numbers server-side, and use a production WSGI server with debug disabled. Do not commit `.env` or database files.
+=======
+# FixMyHome1
+>>>>>>> origin/Dhivya
