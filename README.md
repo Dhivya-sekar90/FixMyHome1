@@ -145,3 +145,9 @@ Ashwini-PR4
 - Use the admin login to manage bookings.
 - Make sure the Flask server is running.
  main
+
+## Support
+- For booking issues, contact the administrator.
+- Users should provide valid contact details.
+- Check booking status in the My Bookings dashboard.
+- Contact the admin for technician assignment queries.
