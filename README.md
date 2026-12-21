@@ -104,3 +104,13 @@ FixMyHome provides the following home services:
 5. Admin Dashboard
 6. Technician Management
 7. Booking Status Tracking
+
+## System Requirements
+
+- Operating System: Windows 10/11 or Linux
+- Python 3.10 or above
+- Flask Framework
+- SQLite Database
+- Visual Studio Code
+- Git
+- Modern Web Browser
