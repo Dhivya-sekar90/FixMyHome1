@@ -172,3 +172,10 @@ Ashwini-PR6
 - requirements.txt: Python dependencies.
 - fixmyhome.db: SQLite database.
 - main
+
+## Project Setup
+1. Install Python on your system.
+2. Clone the FixMyHome repository.
+3. Install the required packages using requirements.txt.
+4. Configure the database.
+5. Run the Flask application using python app.py.
