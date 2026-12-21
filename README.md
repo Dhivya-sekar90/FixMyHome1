@@ -43,3 +43,9 @@ This is a local/student project starter, not production-hardened. Before deploym
 =======
 # FixMyHome1
 >>>>>>> origin/Dhivya
+## Application Validation
+
+- User input validation is handled.
+- Booking details are checked before submission.
+- Required fields are validated.
+- Invalid inputs are handled with appropriate messages.
