@@ -67,3 +67,14 @@ This is a local/student project starter, not production-hardened. Before deploym
 - Users can view their booking history.
 - Users can track booking status.
 - Users can view assigned technician details.
+
+## Available Home Services
+
+FixMyHome provides the following home services:
+
+- Plumbing Services
+- Electrical Services
+- Home Cleaning
+- AC Repair and Service
+- Painting Services
+- Carpentry Services
