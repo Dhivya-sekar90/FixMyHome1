@@ -92,3 +92,24 @@ This is a local/student project starter, not production-hardened. Before deploym
 - Backend: Python Flask
 - Database: SQLite
 - Version Control: Git and GitHub
+
+
+## Project Modules
+
+1. User Authentication
+2. Service Browsing
+3. Service Booking
+4. User Dashboard
+5. Admin Dashboard
+6. Technician Management
+7. Booking Status Tracking
+
+## System Requirements
+
+- Operating System: Windows 10/11 or Linux
+- Python 3.10 or above
+- Flask Framework
+- SQLite Database
+- Visual Studio Code
+- Git
+- Modern Web Browser
